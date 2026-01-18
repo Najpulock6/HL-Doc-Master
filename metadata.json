@@ -1,0 +1,5 @@
+{
+  "name": "HL Doc Master",
+  "description": "Advanced Universal Document Converter converting PDF to Word and Text with layout retention using Gemini AI.",
+  "requestFramePermissions": []
+}
